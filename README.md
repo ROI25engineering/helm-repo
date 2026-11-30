@@ -3,7 +3,10 @@
 `simple-service` is the shared application chart. Version 0.1.18 adds opt-in
 startup probes, additional pod ports, a termination grace period and ingress
 NetworkPolicy support, with a Keycloak deployment example. Existing Service and
-Ingress ports are unchanged. `containerPort` now defaults to 80 so the default
+Ingress ports are unchanged.
+Version 0.1.19 lets CronJobs set `podAnnotations` / `podLabels` (for example
+`sidecar.istio.io/inject: "false"`) and renders `startingDeadlineSeconds` on the CronJob
+spec. `containerPort` now defaults to 80 so the default
 Deployment has a valid port; existing explicit port overrides take precedence.
 
 ## Keycloak preparation
